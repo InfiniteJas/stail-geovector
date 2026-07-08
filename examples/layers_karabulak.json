@@ -1,0 +1,8 @@
+{
+  "ORE":        {"layers": ["рудные тела"], "mode": "fill"},
+  "FAULTS":     {"layers": ["Тектонические нарушения"], "mode": "line"},
+  "KANAVA":     {"layers": ["Канава"], "mode": "line"},
+  "CONTOURS":   {"layers": ["Cm1+2 kz", "Q4", "D3бk", "D3 Kz2", "D3KZ1", "ГS", "φ"], "mode": "line"},
+  "ALTERATION": {"layers": ["Ороговакование"], "mode": "line"},
+  "ADITS":      {"layers": ["Штольны"], "mode": "line"}
+}
